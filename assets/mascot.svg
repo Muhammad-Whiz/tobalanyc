@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="180" height="180" role="img">
+
+  <g transform="translate(100,112)">
+    <rect x="-52" y="-15" width="104" height="60" fill="#f5e6d3" stroke="#0d9488" stroke-width="5"/>
+    <path d="M-62,-15 L0,-62 L62,-15 Z" fill="#0d9488"/>
+    <rect x="-14" y="8" width="28" height="37" fill="#b45309">
+      <animate attributeName="height" values="37;10;37" dur="3.4s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="8;35;8" dur="3.4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="-40" y="0" width="16" height="16" fill="#fef3c7" stroke="#0d9488" stroke-width="3"/>
+    <rect x="24" y="0" width="16" height="16" fill="#fef3c7" stroke="#0d9488" stroke-width="3"/>
+    <g transform="translate(0,-62)"><animateTransform attributeName="transform" type="rotate" values="-14; 14; -14" dur="1.6s" repeatCount="indefinite"/>
+      <path d="M-8,6 Q0,-10 8,6 Z" fill="#eab308"/>
+      <circle cx="0" cy="9" r="3" fill="#b45309"/>
+    </g>
+  </g>
+</svg>
